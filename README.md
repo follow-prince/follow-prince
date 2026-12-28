@@ -35,18 +35,30 @@ I like building useful software, experimenting with AI/LLM tools, automating wor
 
 ---
 
-### GitHub Activity
+### GitHub Metrics & Stats
 
 <table>
   <tr>
     <td valign="top" width="50%">
       <a href="https://github.com/follow-prince">
-        <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+        <img src="./github-metrics.svg" alt="GitHub Overview & Languages" width="100%" />
+      </a>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://github.com/follow-prince">
+        <img src="./metrics.terminal.svg" alt="LeetCode, StackOverflow & Traffic" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://github.com/follow-prince">
+        <img src="./metrics.extra.svg" alt="Calendar, Gists, Reactions, Stargazers & Community" width="100%" />
       </a>
     </td>
     <td valign="top" width="50%">
       <a href="https://www.mixerlead.com/">
-        <img src="./metrics.terminal.svg" alt="Developer & Site Metrics" width="100%" />
+        <img src="./metrics.plugin.pagespeed.detailed.svg" alt="MixerLead PageSpeed Insights" width="100%" />
       </a>
     </td>
   </tr>

@@ -22,11 +22,6 @@ jobs:
           config_timezone: Asia/Calcutta
           plugin_calendar: yes
           plugin_calendar_limit: 3
-          plugin_code: yes
-          plugin_code_days: 3
-          plugin_code_lines: 10
-          plugin_code_load: 300
-          plugin_code_visibility: public
           plugin_discussions: yes
           plugin_discussions_categories: yes
           plugin_gists: yes

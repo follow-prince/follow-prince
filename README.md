@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/header-banner.svg" width="100%" alt="PRINCE — AI Systems &amp; Edge Builder @ MixerLead" />
+  <img src="./assets/header-banner.svg" width="100%" alt="PRINCE — AI Systems Builder @ MixerLead" />
 </div>
 
 <div align="center">
 
 <a href="https://www.mixerlead.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=MixerLead+%E2%80%94+Unified+AI+Gateway+(mixerlead.com);One+OpenAI-Compatible+Endpoint+(api.mixerlead.com%2Fv1);AI+Agents+%C2%B7+MCP+Tooling+%C2%B7+Cloudflare+Edge+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=MixerLead+%E2%80%94+Unified+AI+Gateway+(mixerlead.com);One+OpenAI-Compatible+Endpoint+(api.mixerlead.com%2Fv1);AI+Agents+%C2%B7+MCP+Tooling+%C2%B7+Full-Stack+Engineering" alt="Typing SVG" />
 </a>
 
 <br />
@@ -32,7 +32,7 @@
 
 - **Unified LLM Infrastructure:** Building [`api.mixerlead.com/v1`](https://www.mixerlead.com/) — one OpenAI-compatible API for **Llama 4 Scout**, **Llama 3.3 70B**, **GPT-OSS 120B**, **Mistral Small 3.1**, **Gemma 4**, **Qwen3**, and **DeepSeek R1**.
 - **AI Agents & MCP Tooling:** Shipping RAG pipelines, `n8n` integrations, and Model Context Protocol (MCP) tools.
-- **Cloudflare Edge & Open Source:** Deploying Workers, Containers, D1 & R2 systems alongside upstream security and performance PRs.
+- **Cloud Systems & Open Source:** Designing distributed backend pipelines, AppSec tooling, and upstream open-source performance fixes.
 
     </td>
   </tr>
@@ -45,7 +45,7 @@ client = OpenAI(base_url="https://api.mixerlead.com/v1", api_key="YOUR_MIXERLEAD
 ```
 
 > [!NOTE]
-> **Currently Building:** Multi-provider AI Gateway routing, MCP developer tooling, and Cloudflare Container pipelines — open to technical collaborations and OSS contributions.
+> **Currently Building:** Multi-provider AI Gateway routing, MCP developer tooling, and distributed inference pipelines — open to technical collaborations and OSS contributions.
 
 ---
 
@@ -84,7 +84,7 @@ client = OpenAI(base_url="https://api.mixerlead.com/v1", api_key="YOUR_MIXERLEAD
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 <br />
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender_3D-F5792A?style=flat-square&logo=blender&logoColor=white)
@@ -93,13 +93,13 @@ client = OpenAI(base_url="https://api.mixerlead.com/v1", api_key="YOUR_MIXERLEAD
 </div>
 
 <details>
-<summary><b>MixerLead & Edge Engineering Architecture</b></summary>
+<summary><b>MixerLead System Architecture</b></summary>
 
 ```mermaid
 flowchart LR
     A["Apps / AI Agents / MCP"] --> B["MixerLead Gateway (api.mixerlead.com/v1)"]
     B --> C["Llama 4 / DeepSeek R1 / Qwen3 / Gemma 4"]
-    B --> D["Cloudflare Edge (Workers · Containers · D1 · R2)"]
+    B --> D["Distributed Cloud Backend · Storage · Security"]
 ```
 
 </details>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="PR!NCE — AI Infrastructure &amp; Open-Source Systems">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#0B3B59" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="wave-overlay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+  <path d="M0,0 L1200,0 L1200,132 C980,178 760,118 540,148 C320,178 140,126 0,148 Z" fill="url(#bg-grad)" />
+  <path d="M0,0 L1200,0 L1200,118 C940,162 720,104 490,136 C260,168 110,114 0,132 Z" fill="url(#wave-overlay)" />
+  <text x="600" y="76" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="3">
+    PRINCE
+  </text>
+  <text x="600" y="112" text-anchor="middle" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.6">
+    AI Systems &amp; Edge Builder @ MixerLead · Open-Source Contributor · Cloudflare &amp; Full-Stack
+  </text>
+</svg>

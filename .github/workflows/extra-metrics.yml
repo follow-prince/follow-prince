@@ -22,11 +22,6 @@ jobs:
           config_timezone: Asia/Calcutta
           plugin_calendar: yes
           plugin_calendar_limit: 3
-          plugin_discussions: yes
-          plugin_discussions_categories: yes
-          plugin_gists: yes
-          plugin_licenses: yes
-          plugin_licenses_legal: no
           plugin_people: yes
           plugin_people_limit: 12
           plugin_people_shuffle: yes

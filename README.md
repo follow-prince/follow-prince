@@ -39,7 +39,7 @@
 | **MixerLead** | Unified AI Gateway (`api.mixerlead.com/v1`) | [mixerlead.com](https://www.mixerlead.com/) |
 | **Open-Source PRs** | Perf, ISR & security fixes across **Next.js**, **React**, **Tailwind CSS** | [View PRs](https://github.com/pulls?q=is%3Apr+author%3Afollow-prince) |
 | **IkarusAILabs/SafeAI** | Rule fix for tool-definition attribute decorators *(Merged)* | [PR #509](https://github.com/IkarusAILabs/SafeAI/pull/509) |
-| **FOSSUChennai/podu.pics** | CI, security headers, R2 cache & moderation fixes | [PR #19](https://github.com/FOSSUChennai/podu.pics/pull/19) · [#21](https://github.com/FOSSUChennai/podu.pics/pull/21) · [#22](https://github.com/FOSSUChennai/podu.pics/pull/22) |
+| **FOSSUChennai/podu.pics** | CI, security headers, HTTP cache & moderation fixes | [PR #19](https://github.com/FOSSUChennai/podu.pics/pull/19) · [#21](https://github.com/FOSSUChennai/podu.pics/pull/21) · [#22](https://github.com/FOSSUChennai/podu.pics/pull/22) |
 | **n8n-nodes-sarvamai** | Community n8n nodes for Sarvam AI workflows | [Repository](https://github.com/follow-prince/n8n-nodes-sarvamai) |
 | **RSC-Scanner-Toolkit** | Automated Python security scanning toolkit | [Repository](https://github.com/follow-prince/RSC-Scanner-Toolkit) |
 

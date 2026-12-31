@@ -20,8 +20,6 @@ jobs:
           template: classic
           base: ""
           config_timezone: Asia/Calcutta
-          plugin_calendar: yes
-          plugin_calendar_limit: 3
           plugin_people: yes
           plugin_people_limit: 12
           plugin_people_shuffle: yes

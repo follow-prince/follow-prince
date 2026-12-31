@@ -27,11 +27,6 @@ jobs:
           plugin_leetcode_limit_skills: 10
           plugin_leetcode_sections: solved
           plugin_leetcode_user: iam-prince
-          plugin_notable: yes
-          plugin_notable_filter: ""
-          plugin_notable_from: all
-          plugin_notable_types: commit, pull_request
-          plugin_notable_repositories: yes
           plugin_stackoverflow: yes
           plugin_stackoverflow_limit: 2
           plugin_stackoverflow_lines: 3

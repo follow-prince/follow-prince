@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://www.mixerlead.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+MixerLead+(mixerlead.com)+%E2%80%94+Unified+AI+Gateway;One+OpenAI-Compatible+Endpoint+(api.mixerlead.com%2Fv1);AI+Agents%2C+MCP+Tooling+%26+Cloudflare+Edge+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=MixerLead+%E2%80%94+Unified+AI+Gateway+(mixerlead.com);One+OpenAI-Compatible+Endpoint+(api.mixerlead.com%2Fv1);AI+Agents+%C2%B7+MCP+Tooling+%C2%B7+Cloudflare+Edge+Systems" alt="Typing SVG" />
 </a>
 
 <br />

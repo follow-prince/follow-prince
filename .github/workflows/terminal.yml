@@ -1,6 +1,5 @@
 name: Metrics
 on:
-  # Schedule updates (daily at midnight UTC)
   schedule: [{cron: "0 0 * * *"}]
   workflow_dispatch:
   push:
@@ -17,25 +16,16 @@ jobs:
           filename: metrics.terminal.svg
           token: ${{ secrets.METRICS_TOKEN }}
 
-          # Options
           user: follow-prince
           template: classic
           base: ""
           config_timezone: Asia/Calcutta
           plugin_leetcode: yes
-          plugin_leetcode_limit_recent: 5
-          plugin_leetcode_limit_skills: 10
+          plugin_leetcode_limit_recent: 0
+          plugin_leetcode_limit_skills: 0
           plugin_leetcode_sections: solved
           plugin_leetcode_user: iam-prince
-          plugin_stackoverflow: yes
-          plugin_stackoverflow_limit: 2
-          plugin_stackoverflow_lines: 3
-          plugin_stackoverflow_lines_snippet: 0
-          plugin_stackoverflow_sections: answers-top, questions-recent
-          plugin_stackoverflow_user: 20083147
-          plugin_stars: yes
-          plugin_stars_limit: 4
           plugin_topics: yes
-          plugin_topics_limit: 12
+          plugin_topics_limit: 10
           plugin_topics_mode: starred
           plugin_topics_sort: stars

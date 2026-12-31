@@ -1,10 +1,6 @@
 name: Extra Metrics
 on:
-  schedule: [{cron: "0 0 * * *"}]
   workflow_dispatch:
-  push:
-    branches: ["master", "main"]
-    paths: [".github/workflows/extra-metrics.yml"]
 jobs:
   github-metrics:
     runs-on: ubuntu-latest

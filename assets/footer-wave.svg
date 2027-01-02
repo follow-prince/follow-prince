@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="Footer Wave">
-  <defs>
-    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="55%" stop-color="#0B3B59" />
-      <stop offset="100%" stop-color="#0EA5E9" />
-    </linearGradient>
-  </defs>
-  <path d="M0,38 C220,4 440,68 680,28 C900,-8 1060,46 1200,22 L1200,90 L0,90 Z" fill="url(#footer-grad)" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" aria-label="Footer Wave" role="img" viewBox="0 0 1200 90"><defs><linearGradient id="footer-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F172A"/><stop offset="55%" stop-color="#0B3B59"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient></defs><path fill="url(#footer-grad)" d="M0,38 C220,4 440,68 680,28 C900,-8 1060,46 1200,22 L1200,90 L0,90 Z"/></svg>
